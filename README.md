@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/config-banner-dark.png">
+  <img alt="config" src="art/config-banner-light.png">
+</picture>
+
 #  Config
 > A PHP utility that creates a configuration object from multi file, cross-referencing php array maps or yaml files
 
