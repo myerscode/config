@@ -3,9 +3,6 @@
   <img alt="config" src="art/config-banner-light.png">
 </picture>
 
-#  Config
-> A PHP utility that creates a configuration object from multi file, cross-referencing php array maps or yaml files
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/config/v/stable)](https://packagist.org/packages/myerscode/config)
 [![Total Downloads](https://poser.pugx.org/myerscode/config/downloads)](https://packagist.org/packages/myerscode/config)
 [![PHP Version Require](http://poser.pugx.org/myerscode/config/require/php)](https://packagist.org/packages/myerscode/config)
