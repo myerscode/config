@@ -11,7 +11,7 @@
     ],
     "require": {
         "ext-json": "*",
-        "php": "^8.5",
+        "php": "^8.6",
         "myerscode/utilities-bags": "^2026",
         "myerscode/utilities-files": "^2026",
         "myerscode/utilities-strings": "^2026",
