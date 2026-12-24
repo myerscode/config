@@ -13,7 +13,7 @@ final class MixedLoadTest extends TestCase
     {
         $base = strtoupper(substr(PHP_OS, 0, 3)) === 'WIN' ? 'D:\\myerscode\\' : '/home/myerscode/';
 
-        $src = dirname(__DIR__) . '/src';
+        $src = __DIR__ . '/../src';
 
         $data = [
             'base' => $base,
