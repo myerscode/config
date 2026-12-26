@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 return [
     'references' => [
         'slash_t' => '\Tests\Mocks\DemoApp',
